@@ -1,0 +1,8 @@
+{
+  "name": "Registro de Condiciones Socioeconómicas y Psicosociales",
+  "description": "Sistema de registro, visualización y análisis de condiciones de trabajadores con encriptación, alertas y reportes automáticos mediante IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
